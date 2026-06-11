@@ -1,0 +1,17 @@
+{
+  "name": "N2语法",
+  "short_name": "N2语法",
+  "description": "N2语法突击背诵与错题强化工具",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

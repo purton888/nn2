@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="N2语法移动端突击背诵工具：学习、复习、错题强化与SM-2间隔计划。"
+    />
+    <title>N2语法</title>
+    <link rel="manifest" href="./manifest.webmanifest?v=4" />
+    <link rel="stylesheet" href="./styles.css?v=4" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">N2语法</p>
+          <h1 id="screenTitle">今日突击</h1>
+        </div>
+        <button id="resetButton" class="icon-button" type="button" aria-label="重置学习记录" title="重置">
+          ↺
+        </button>
+      </header>
+
+      <section class="stats" aria-label="学习进度">
+        <div>
+          <span id="dueCount">0</span>
+          <small>待复习</small>
+        </div>
+        <div>
+          <span id="newCount">0</span>
+          <small>未学习</small>
+        </div>
+        <div>
+          <span id="masteredCount">0</span>
+          <small>已掌握</small>
+        </div>
+        <div>
+          <span id="wrongCount">0</span>
+          <small>错题</small>
+        </div>
+      </section>
+
+      <section class="progress-panel" aria-label="总共已学习">
+        <div id="progressCircle" class="progress-circle" style="--progress: 0%">
+          <span id="progressPercent">0</span>
+        </div>
+        <div>
+          <p class="progress-title">总共已学习</p>
+          <p id="progressText" class="progress-text">0 / 0</p>
+        </div>
+      </section>
+
+      <nav class="tabs" aria-label="模式切换">
+        <button class="tab active" type="button" data-mode="mix">混合</button>
+        <button class="tab" type="button" data-mode="learn">学习</button>
+        <button class="tab" type="button" data-mode="review">复习</button>
+        <button class="tab" type="button" data-mode="wrong">错题</button>
+      </nav>
+
+      <section id="card" class="study-card" aria-live="polite"></section>
+
+      <section class="actions" aria-label="答题操作">
+        <button id="nextButton" class="primary hidden" type="button">下一题</button>
+      </section>
+    </main>
+
+    <template id="emptyTemplate">
+      <div class="empty">
+        <p class="tag">今日清空</p>
+        <h2>暂时没有要处理的内容</h2>
+        <p>可以切到学习模式继续增加新内容，或稍后回来复习。</p>
+      </div>
+    </template>
+
+    <script src="./app.js?v=4" type="module"></script>
+  </body>
+</html>
